@@ -18,7 +18,7 @@ M.Tech CSE Student at IIT Bhubaneswar | AI/ML Research Enthusiast | Software Dev
   - Secure Drone Communication Systems
 
 - 🌐 Also interested in:
-  - Full Stack Web Development
+  - Full Stack Development
   - Backend System Design
   - REST APIs
   - Cloud & Database Integration
