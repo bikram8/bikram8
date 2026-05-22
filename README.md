@@ -93,7 +93,6 @@ M.Tech CSE Student at IIT Bhubaneswar | AI/ML Research Enthusiast | Software Dev
 ## 📌 Featured Projects
 
 ### 🛡️ Malware Detection & Prevention for Drone Data
->  Funded Research Project
 
 - Multi-layer malware detection architecture
 - Signature-based detection
