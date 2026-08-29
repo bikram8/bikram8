@@ -8,8 +8,8 @@ M.Tech CSE Student at IIT Bhubaneswar | AI/ML Research Enthusiast | Software Dev
 
 ## 🚀 About Me
 
-- 🎓 Pursuing **M.Tech in Computer Science Engineering** at **IIT Bhubaneswar**
-- 💡 Passionate about building intelligent, scalable, and secure systems
+- 🎓 Pursuing **M.Tech in Computer Science & Engineering** at **IIT Bhubaneswar** 
+- 💡 Building secure, scalable backend systems in **Java/Spring Boot** and **Python/Flask**
 - 🔬 Researching in the domain of:
   - AI/ML Classifiers
   - Malware Detection Systems
@@ -17,27 +17,12 @@ M.Tech CSE Student at IIT Bhubaneswar | AI/ML Research Enthusiast | Software Dev
   - Network Security & Intrusion Detection
   - Secure Drone Communication Systems
 
-- 🌐 Also interested in:
-  - Full Stack Development
-  - Backend System Design
-  - REST APIs
-  - Cloud & Database Integration
-  - Real-Time Applications
+- 🛡️ Currently working on my **M.Tech Thesis** (BEL-Funded Research Project):
+  > **AI/ML Malware Detection for Drone Data** — a multi-layer detection architecture achieving 92% detection accuracy on a 10K+ sample dataset
 
-- 🛡️ Currently working on a  Research Project As Mtech Thesis**
-  focused on:
-  > **Malware Detection & Prevention for Drone Data using Multi-Layer Detection Architecture**
-
----
-
-## 🔭 Current Research & Development Focus
-
-- AI/ML based Malware Detection
-- Sandbox-based Behavioral Analysis
-- Network Intrusion Detection using XGBoost
-- Secure Drone Ecosystems
-- Full Stack Application Development
-- Real-Time Communication Systems
+- 📝 2 peer-reviewed publications | 3 end-to-end shipped projects
+- 🧑‍🏫 Teaching Assistant for the Data Structures Laboratory at IIT Bhubaneswar
+- 🧩 Solved 450+ problems on LeetCode
 
 ---
 
@@ -50,7 +35,6 @@ M.Tech CSE Student at IIT Bhubaneswar | AI/ML Research Enthusiast | Software Dev
   <img src="https://img.shields.io/badge/Malware%20Analysis-black?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Sandboxing-darkgreen?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Network%20Security-purple?style=for-the-badge"/>
-
 </p>
 
 ---
@@ -67,20 +51,19 @@ M.Tech CSE Student at IIT Bhubaneswar | AI/ML Research Enthusiast | Software Dev
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="40" height="40"/>
 </p>
 
-### 🌐 Full Stack Development
+### 🌐 Backend & Frameworks
 <p align="left">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flask/flask-original.svg" width="40" height="40"/>
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="40" height="40"/>
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" width="40" height="40"/>
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-plain.svg" width="40" height="40"/>
 </p>
 
-### ⚡ Tools & Technologies
+### ⚡ Tools & Cloud
 <p align="left">
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/androidstudio/androidstudio-original.svg" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flask/flask-original.svg" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="40" height="40"/>
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="40" height="40"/>
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="40" height="40"/>
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="40" height="40"/>
@@ -92,45 +75,44 @@ M.Tech CSE Student at IIT Bhubaneswar | AI/ML Research Enthusiast | Software Dev
 
 ## 📌 Featured Projects
 
-### 🛡️ Malware Detection & Prevention for Drone Data
+### 🛡️ AI/ML Malware Detection for Drone Data — *M.Tech Thesis (BEL-Funded)*
+- Multi-layer malware detection architecture combining ML classifiers, signature-based scanning, and behavioral sandboxing
+- Achieved 92% detection accuracy on a 10K+ sample dataset
+- Built end-to-end pipeline for secure ingestion, validation, and threat assessment of drone telemetry — cut manual triage time by 60%
+- Collaborating with BEL engineers in monthly reviews to translate defense-grade security requirements into system design
 
-- Multi-layer malware detection architecture
-- Signature-based detection
-- AI/ML malware classifier
-- Sandbox-based behavioral analysis
-- Real-time threat monitoring for drone ecosystems
+### 💳 SecurePay — Secure Payment Processing Platform
+`Java` `Spring Boot` `PostgreSQL` `JWT` `Docker` `JUnit`
+- Secure, RESTful payment-processing backend with JWT authentication and role-based access control
+- Rule-based fraud-risk detection module validated on 10,000+ simulated transactions
+- Applied Strategy and Factory design patterns; backed by a JUnit suite covering 85% of business logic
+- 🔗 [GitHub](https://github.com/bikram8/SecurePay-Secure-Payment-Processing-Platform)
 
-### 🌐 Personalized Full Stack WhatsApp Web Clone
-- Real-time chat and messaging system
-- Responsive modern frontend
-- Authentication & database integration
-- Full Stack architecture with scalable backend
+### ⚙️ MLP-Aware Cache Replacement Policy
+`C` `SimpleScalar Simulator` `Computer Architecture`
+- Designed an MLP-aware (Memory-Level Parallelism) cache replacement policy, choosing eviction victims based on overlapping miss behavior instead of traditional LRU/FIFO
+- Improved processor IPC by ~12% with no structural hardware changes; reduced L2 cache conflict and capacity misses
+- 🔗 [GitHub](https://github.com/bikram8/MLP_Aware_CACHE)
 
-### 📊 Network Intrusion Detection using XGBoost
-- Optimized XGBoost with Grid Search & Early Stopping
-- Achieved high detection accuracy on UNSW-NB15 dataset
-- Improved Precision, Recall & F1-score
-
-### 💬 Real-Time Chat Application
-- Android app using Firebase
-- Real-time messaging
-- Online/offline status tracking
-- Friend request system
-
-### 🎭 Sentiment Analysis of Code-Mixed Comments
-- NLP-based bilingual sentiment classifier
-- Flask-powered ML web application
-- YouTube comment behavior analysis
+### 🎭 Sentiment Analysis of Code-Mixed Video Comments
+`Python` `Flask` `HTML` `JavaScript` `CSS`
+- Full-stack Flask app to scrape and analyze bilingual (Hindi-English) YouTube comments using Selenium and NLP-based sentiment classification
+- Interactive dashboard visualizing sentiment trends and comment-level predictions
+- 🔗 [GitHub](https://github.com/bikram8/YouTube-Comment-Insight-Analyzer-sentiment_analysis-)
 
 ---
 
+
+
 ## 📄 Research Publications
 
-📘 **Optimizing XGBoost Hyperparameters for Network Intrusion Detection**  
-Conference: ICCCSMD-2024
+📘 **Optimising XGBoost Hyperparameters for Network Intrusion Detection**
+Conference: ICCCSMD 2024 — Improved intrusion-detection accuracy through feature selection and hyperparameter tuning
+🔗 [Paper Link](https://ieeexplore.ieee.org/document/11015173)
 
-📘 **Performance Analysis of Diabetes Forecasting using Machine Learning Techniques**  
-Conference: ICIICS-2024
+📘 **Performance Analysis of Diabetes Forecasting using Machine Learning**
+Conference: IICICS 2024 — Evaluated multiple ML models using AUC, precision, and recall
+🔗 [Paper Link](https://ieeexplore.ieee.org/document/11031750)
 
 ---
 
@@ -139,7 +121,6 @@ Conference: ICIICS-2024
 - Advanced Machine Learning
 - Full Stack System Design
 - Malware Reverse Engineering
-- CCNA & Networking
 - Secure AI Systems
 - Cloud Deployment & DevOps
 
@@ -153,8 +134,12 @@ Conference: ICIICS-2024
 <img align="center" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="github" height="35" width="35"/>
 </a>
 
-<a href="https://linkedin.com/in/bikram-shahi" target="blank">
+<a href="https://www.linkedin.com/in/bikram-shahi-4bb1b5220" target="blank">
 <img align="center" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linkedin/linkedin-original.svg" alt="linkedin" height="35" width="35"/>
+</a>
+
+<a href="https://leetcode.com/u/bikramshahi229/" target="blank">
+<img align="center" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/leetcode/leetcode-original.svg" alt="leetcode" height="35" width="35"/>
 </a>
 
 <a href="mailto:bikramshahi228@gmail.com">
@@ -167,4 +152,4 @@ Conference: ICIICS-2024
 
 ## ⚡ Quote I Believe In
 
-> “Building intelligent, scalable, and secure systems for the future.”
+> "Building intelligent, scalable, and secure systems for the future."
