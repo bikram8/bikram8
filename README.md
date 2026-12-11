@@ -22,7 +22,8 @@ M.Tech CSE Student at IIT Bhubaneswar | AI/ML Research Enthusiast | Software Dev
 
 - 📝 2 peer-reviewed publications | 3 end-to-end shipped projects
 - 🧑‍🏫 Teaching Assistant for the Data Structures Laboratory at IIT Bhubaneswar
-- 🧩 Solved 450+ problems on LeetCode
+- Student Placement Coordinator at IIT Bhubaneswar
+- 🧩 Solved 600+ problems on LeetCode
 
 ---
 
